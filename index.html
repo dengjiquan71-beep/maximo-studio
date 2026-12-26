@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>马西莫定制工作室</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf5;color:#49372f;font-family:"Microsoft YaHei",sans-serif;line-height:1.8}
+header{padding:18px 6%;display:flex;justify-content:space-between;background:#fff;position:sticky;top:0}
+header b{color:#bd806e;font-size:19px}
+nav a{margin-left:15px;color:#806c61;text-decoration:none;font-size:13px}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#fff1e9,#f2ded3)}
+.hero .pic{font-size:100px}
+h1{font-size:38px;line-height:1.4}
+h1 span{color:#bd806e}
+.hero p{color:#806c61}
+.btn{display:inline-block;background:#bd806e;color:white;padding:11px 25px;border-radius:30px;text-decoration:none;margin-top:15px}
+section{padding:55px 6%;max-width:1100px;margin:auto}
+.heading{text-align:center;margin-bottom:30px}
+.heading small{color:#bd806e;letter-spacing:3px}
+.heading h2{font-size:28px;margin:5px}
+.heading p{color:#927d72}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid #eadbd1;border-radius:20px;padding:22px;text-align:center}
+.icon{background:#f8e8df;border-radius:15px;padding:20px;font-size:48px}
+.card:nth-child(2) .icon{background:#e9eee5}
+.card:nth-child(3) .icon{background:#eee5f1}
+.card h3{margin-bottom:5px}
+.card p{font-size:14px;color:#927d72}
+.price{font-size:26px;color:#bd806e;font-weight:bold}
+.price small{font-size:13px;color:#927d72}
+.notice{background:#f7eee8;padding:16px;border-radius:14px;margin-top:20px;font-size:13px;color:#806c61}
+.about{background:#f6eee8;padding:50px 8%;border-radius:25px}
+.about p{color:#806c61}
+.tags span{display:inline-block;background:white;border:1px solid #eadbd1;padding:5px 12px;border-radius:20px;font-size:12px;margin:5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.step{background:white;border:1px solid #eadbd1;border-radius:16px;padding:20px}
+.step strong{font-size:27px;color:#bd806e}
+.step p{font-size:13px;color:#927d72}
+footer{text-align:center;background:#49372f;color:white;padding:30px;font-size:13px}
+@media(max-width:650px){
+.cards,.steps{grid-template-columns:1fr}
+h1{font-size:32px}
+header{align-items:center}
+nav a{margin-left:7px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<header>
+<b>马西莫定制工作室</b>
+<nav>
+<a href="#services">定制服务</a>
+<a href="#about">关于我</a>
+<a href="#order">下单流程</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="pic">🧸🎨</div>
+<h1>把喜欢的灵感<br>变成小镇里的<span>专属作品</span></h1>
+<p>心动小镇唱片定制 · 画板创作</p>
+<p>用一点点灵感，为你的小镇生活增添独特的快乐。</p>
+<a class="btn" href="#services">探索定制服务 →</a>
+</div>
+
+<section id="services">
+<div class="heading">
+<small>CUSTOM SERVICES</small>
+<h2>定制服务</h2>
+<p>选一个喜欢的项目，把想法交给我吧</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="icon">🎵</div>
+<h3>唱片定制</h3>
+<p>把喜欢的旋律带进心动小镇。</p>
+<div class="price">3r <small>/ 首</small></div>
+</div>
+<div class="card">
+<div class="icon">🖼️</div>
+<h3>普通画板定制</h3>
+<p>记录喜欢的角色、脑洞和生活。</p>
+<div class="price">8r <small>/ 张</small></div>
+<p>4张 35r　·　9张 80r</p>
+</div>
+<div class="card">
+<div class="icon">✨</div>
+<h3>高级画板定制</h3>
+<p>更精致的定制选择，丰富画面细节。</p>
+<div class="price">75r <small>/ 4张</small></div>
+<p>9张 168r</p>
+</div>
+</div>
+<div class="notice">
+温馨提示：唱片并非所有曲谱都能弹奏，接单前会先确认曲目情况，感谢理解。画板可按你的想法沟通定制。
+</div>
+</section>
+
+<section id="about">
+<div class="about">
+<div class="heading">
+<small>ABOUT THE CREATOR</small>
+<h2>关于我</h2>
+</div>
+<p>你好呀，欢迎来到马西莫定制工作室！</p>
+<p>我毕业于华南理工大学计算机科学与技术专业，喜欢设计、绘画和把创意变成作品，也很享受在心动小镇里用画板与音乐记录灵感。</p>
+<p>希望认真对待每一份定制，让你的想法在小镇里变成独一无二的小惊喜。</p>
+<div class="tags">
+<span>视觉设计</span><span>图片精修</span>
+<span>创意绘画</span><span>心动小镇玩家</span>
+</div>
+</div>
+</section>
+
+<section id="order">
+<div class="heading">
+<small>HOW TO ORDER</small>
+<h2>轻松三步，开启定制</h2>
+<p>先沟通想法，再确认内容与价格</p>
+</div>
+<div class="steps">
+<div class="step">
+<strong>01</strong>
+<h3>告诉我你的想法</h3>
+<p>说明定制项目，提供曲目、图片或参考内容。</p>
+</div>
+<div class="step">
+<strong>02</strong>
+<h3>确认细节与报价</h3>
+<p>沟通制作要求、数量和最终价格。</p>
+</div>
+<div class="step">
+<strong>03</strong>
+<h3>完成定制</h3>
+<p>按照确认内容完成作品，及时沟通交付。</p>
+</div>
+</div>
+</section>
+
+<footer>
+<strong>马西莫定制工作室</strong>
+<p>让每一份喜欢，都在心动小镇里留下作品。</p>
+<p>© 2026 马西莫定制工作室</p>
+</footer>
+</body>
+</html>
